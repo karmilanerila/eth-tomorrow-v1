@@ -6,7 +6,7 @@
 - Live check at build: acceptingSubmissions=true, submissionCount=99 (23:3x WIB 5 Dec)
 - Next round cutoff: 2026-12-06T00:19:25Z — submit before then to move up
 - Repo: https://github.com/karmilanerila/eth-tomorrow-v1
-- Commit: f357529c786377a63a1c2657a80d3c81971908fd (initial; STATUS.md commit line added in follow-up commit)
+- Commit (code): b89df3ff147ae41fdf23d71f5b9335e33ac87ff2 — submit HEAD is the commit carrying this STATUS.md update (see git log).
 - Local check: PASS — determinism 2x, byte-identical entry.txt (194 bytes, UTF-8, mode 0644)
 
 ## Final entry (194 chars, 1 price + 1 sentence)
